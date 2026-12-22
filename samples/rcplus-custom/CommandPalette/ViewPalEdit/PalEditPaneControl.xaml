@@ -1,0 +1,166 @@
+﻿<UserControl x:Class="CommandPalette.ViewControls.PalEditPaneControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:CommandPalette.ViewControls"
+             xmlns:rt="clr-namespace:CommandPalette"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid Margin="8">
+        <Grid.Resources>
+            <Style TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+                <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="{x:Type ListBoxItem}">
+                            <Border
+                                x:Name="ItemBorder"
+                                Padding="{TemplateBinding Padding}"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}">
+                                <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsSelected" Value="true">
+                                    <Setter TargetName="ItemBorder" Property="Background" Value="{DynamicResource {x:Static SystemColors.HighlightBrushKey}}" />
+                                    <Setter Property="Foreground" Value="{DynamicResource {x:Static SystemColors.HighlightTextBrushKey}}" />
+                                </Trigger>
+                                <Trigger Property="IsEnabled" Value="false">
+                                    <Setter Property="Foreground" Value="{DynamicResource {x:Static SystemColors.GrayTextBrushKey}}" />
+                                </Trigger>
+                                <Trigger Property="IsKeyboardFocusWithin" Value="True">
+                                    <Setter Property="IsSelected" Value="True" />
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </Grid.Resources>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="4*"/>
+        </Grid.ColumnDefinitions>
+        <Grid Grid.Column="0" Margin="0 0 4 0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="0.6*"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="1.2*"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <StackPanel Grid.Row="0">
+                <TextBlock Text="{Binding Path=[Common_Name].Value, Source={x:Static rt:Main.Captions}}"/>
+                <TextBox x:Name="_txtBoxName" MaxLength="256" TextWrapping="Wrap"/>
+                <TextBlock Text="{Binding Path=[Common_Description].Value, Source={x:Static rt:Main.Captions}}" Margin="0 8 0 0"/>
+                <TextBox x:Name="_txtBoxDescription" MaxLength="256" TextWrapping="Wrap" Height="40"/>
+                <TextBlock Text="{Binding Path=[CmdSetEdit_Sets].Value, Source={x:Static rt:Main.Captions}}" Margin="0 8 0 0"/>
+                <ListBox x:Name="_listBoxPalSet" DisplayMemberPath="DisplayText"/>
+            </StackPanel>
+            <Border Grid.Row="1" Margin="0 8" BorderBrush="LightGray" BorderThickness="4" CornerRadius="4">
+                <Grid Cursor="">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0" x:Name="_gridBtnSurface" Background="LightGray">
+                        <TextBlock x:Name="_txtBlockBtnSurface" HorizontalAlignment="Center" VerticalAlignment="Center" Text="AAA" TextWrapping="Wrap"/>
+                    </Grid>
+                    <GridSplitter Grid.Row="1" Height="2" Background="LightGray" VerticalAlignment="Center" HorizontalAlignment="Stretch" Cursor="SizeNS"/>
+                    <TextBlock Grid.Row="2" x:Name="_txtBlockBtnCmd" VerticalAlignment="Top" Background="White" FontSize="11" Height="40" Text="BBB" Padding="4 1" TextWrapping="Wrap"/>
+                </Grid>
+            </Border>
+            <GridSplitter Grid.Row="2" Height="4" Background="Transparent" VerticalAlignment="Center" HorizontalAlignment="Stretch" Cursor="SizeNS"/>
+            <UniformGrid Grid.Row="3" x:Name="_gridPalItemBtns" Columns="8" Rows="8" Margin="0 0 0 0"/>
+            <GridSplitter Grid.Row="4" Height="4" Background="Transparent" VerticalAlignment="Center" HorizontalAlignment="Stretch" Cursor="SizeNS"/>
+            <Grid Grid.Row="5" HorizontalAlignment="Center" Margin="0 8 0 0" VerticalAlignment="Top">
+                <Ellipse Width="90" Height="90" StrokeThickness="2" Stroke="LightGray" Fill="White" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <Grid.Resources>
+                        <Style TargetType="RepeatButton">
+                            <Setter Property="OverridesDefaultStyle" Value="True" />
+                            <Setter Property="Height" Value="30" />
+                            <Setter Property="Width" Value="30" />
+                            <Setter Property="Margin" Value="-2" />
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="{x:Type RepeatButton}">
+                                        <Border CornerRadius="9" Background="{TemplateBinding Background}" BorderBrush="LightGray" BorderThickness="1">
+                                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                        </Border>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="true">
+                                    <Setter Property="Background" Value="#CDD2D4"/>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Grid.Resources>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <RepeatButton Grid.Row="1" Grid.Column="0" x:Name="_btnLeft">
+                        <Path Data="M10,0 L0,5 10,10 Z" Fill="Gray" Stroke="#333"/>
+                    </RepeatButton>
+                    <RepeatButton Grid.Row="1" Grid.Column="2" x:Name="_btnRight">
+                        <Path Data="M0,0 L10,5 0,10 Z" Fill="Gray" Stroke="#333"/>
+                    </RepeatButton>
+                    <RepeatButton Grid.Row="0" Grid.Column="1" x:Name="_btnUp">
+                        <Path Data="M0,10 L10,10 5,0 Z" Fill="Gray" Stroke="#333"/>
+                    </RepeatButton>
+                    <RepeatButton Grid.Row="2" Grid.Column="1" x:Name="_btnDown">
+                        <Path Data="M0,0 L10,0 5,10 Z" Fill="Gray" Stroke="#333"/>
+                    </RepeatButton>
+                </Grid>
+            </Grid>
+        </Grid>
+        <GridSplitter Grid.Column="1" x:Name="_gridSplitter" Width="8" Background="Transparent" VerticalAlignment="Stretch" HorizontalAlignment="Center" Cursor="SizeWE"/>
+        <Grid Grid.Column="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0" Margin="0 0 0 8">
+                <Grid.Resources>
+                    <Style TargetType="Button">
+                        <Setter Property="Margin" Value="4 0 0 0"/>
+                    </Style>
+                </Grid.Resources>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBox Grid.Row="0" x:Name="_txtBoxPSetDescription" MaxLength="256" Margin="0 0 4 0"/>
+                <Button Grid.Column="1" x:Name="_btnClearAll" Content="{Binding Path=[CmdSetEdit_ClearAllSet].Value, Source={x:Static rt:Main.Captions}}"/>
+                <Button Grid.Column="2" x:Name="_btnClear" Content="{Binding Path=[CmdSetEdit_ClearThisSet].Value, Source={x:Static rt:Main.Captions}}"/>
+            </Grid>
+            <StackPanel Grid.Row="1" Orientation="Horizontal">
+                <RadioButton Content="{Binding Path=[CmdSetEdit_OrderHorizontal].Value, Source={x:Static rt:Main.Captions}}" x:Name="_radioBtnOrderHorizontal" IsChecked="True"/>
+                <RadioButton Content="{Binding Path=[CmdSetEdit_OrderVertical].Value, Source={x:Static rt:Main.Captions}}" x:Name="_radioBtnOrderVertical" Margin="8 0 0 0"/>
+            </StackPanel>
+            <ListBox Grid.Row="2" x:Name="_listBoxPalItem" SelectionMode="Extended" ScrollViewer.VerticalScrollBarVisibility="Visible" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                <ListBox.ItemContainerStyle>
+                    <Style TargetType="{x:Type ListBoxItem}" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+                        <Setter Property="Padding" Value="2"/>
+                    </Style>
+                </ListBox.ItemContainerStyle>
+            </ListBox>
+        </Grid>
+    </Grid>
+</UserControl>

@@ -1,7 +1,7 @@
 # Epson RC+ 8.0 <br/>RC+ Extensions
 
-Rev.3  
-ENM269S9174F  
+Rev.4  
+ENM26ZS9542F  
 
 [日本語](./readme_ja.md) / [English](./readme.md)
 
@@ -19,7 +19,7 @@ For details about API specification, refer to the following RC+ Extensions API r
 
 ## 2. Sample Project of Extension
 
-The `samples` folder includes the actual source code of Extension distributed by Epson.
+The `samples` folder includes the actual source code of Extension distributed by Epson.  
 Refer to this source code when checking the specific implementation method to develop an Extension.
 
 For details on each sample, refer to readme that is placed in each folder.
@@ -34,9 +34,9 @@ For details on each sample, refer to readme that is placed in each folder.
 | WebCamRecorder | You can use the web camera connected to the PC to preview and record videos. The project is separated into Beginner and Intermediate. |
 | IntegratedJogPanel |While viewing the point position in 2D view, you can create and edit the continuous list of points on a single screen efficiently. |
 | SMCElectricGripper | It enables you to set and control the SMC LEHR series electric grippers. |
-| SpelAnalysisTool | To facilitate analysis of SPEL+ programs, this extension provides a logging library and a screen for displaying output logs in tables, graphs, and other formats. |
-| VanguardModelPFScrewdriver | An extension for configuring and controlling the electric torque screwdriver manufactured by Vanguard Systems Inc.  |
-
+| SpelAnalysisTool | To make it easier to analyze the SPEL+ program, we have provided a screen that displays the log output library and the log that is output as a table and graph. |
+| VanguardModelPFScrewdriver | This is an extension that supports the Vanguard system's electric driver. |
+| CommandPallet | We provide a screen specifically for freely assigning SPEL commands to buttons arranged in a grid and execute them. |
 
 **PC Vision Custom Vision Objects**
 

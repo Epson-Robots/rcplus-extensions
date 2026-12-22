@@ -1,0 +1,1031 @@
+{
+  "SetName": "Sample",
+  "SetDescription": "Sample",
+  "InitialLaunchMethodIsDialog": false,
+  "ConnectControllerAtLaunch": false,
+  "CommandHistoryRecStartAtLaunch": true,
+  "DockingMaximumWidthLimit": true,
+  "DockingMaximumWidth": 700,
+  "DockingShowInstruction": true,
+  "DockingShowCommandHistory": true,
+  "DialogMaximized": false,
+  "DialogSizeVariable": true,
+  "DialogSizeWidth": 700,
+  "DialogSizeHeight": 700,
+  "SuppressEditing": false,
+  "MainPanelBgColor": "Green",
+  "MainPanelBtnClickSound": true,
+  "DisplayAreaFont": "Arial",
+  "DisplayAreaFontSize": 11,
+  "DisplayAreaBgColor": "GhostWhite",
+  "DisplayAreaFgColor": "Black",
+  "CommandBtnFont": "Arial",
+  "CommandBtnFontSize": 11,
+  "IsSpeechEnabled": true,
+  "SpeechVoiceCulture": "en-US",
+  "SpeechVoiceName": "Microsoft Zira",
+  "SpeechRunWord": "Execute",
+  "SpeechErrorOccurredWord": "Error occurred",
+  "PalSets": [
+    {
+      "No": 0,
+      "Description": "Frequently",
+      "PalItems": [
+        {
+          "LocateRow": 0,
+          "LocateCol": 0,
+          "ColorName": "Orange",
+          "Description": "",
+          "Command": "Reset"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 1,
+          "ColorName": "Orange",
+          "Description": "",
+          "Command": "Motor On"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 2,
+          "ColorName": "Orange",
+          "Description": "",
+          "Command": "Motor Off"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 0,
+          "ColorName": "Yellow",
+          "Description": "CmdHistStart",
+          "Command": "CommandPalette_CMD_CommandHistoryRecStart"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 1,
+          "ColorName": "Yellow",
+          "Description": "CmdHistEnd",
+          "Command": "CommandPalette_CMD_CommandHistoryRecEnd"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 3,
+          "ColorName": "Yellow",
+          "Description": "CmdHistClr",
+          "Command": "CommandPalette_CMD_CommandHistoryClear"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 4,
+          "ColorName": "Yellow",
+          "Description": "CmdHistSave",
+          "Command": "CommandPalette_CMD_CommandHistorySave"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 1,
+          "ColorName": "DeepSkyBlue",
+          "Description": "Instruction",
+          "Command": "CommandPalette_CMD_ShowInstructionWindow"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 3,
+          "ColorName": "Yellow",
+          "Description": "CmdHistory",
+          "Command": "CommandPalette_CMD_ShowCommandHistoryWindow"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 3,
+          "ColorName": "Yellow",
+          "Description": "CmdHistoryFile",
+          "Command": "CommandPalette_CMD_ShowCommandHistoryFileWindow"
+        }
+      ]
+    },
+    {
+      "No": 1,
+      "Description": "Task",
+      "PalItems": [
+        {
+          "LocateRow": 1,
+          "LocateCol": 1,
+          "ColorName": "Orange",
+          "Description": "Start main",
+          "Command": "Extension_CMD_TaskStart"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 2,
+          "ColorName": "Orange",
+          "Description": "Start test",
+          "Command": "Extension_CMD_TaskStart \u0022test\u0022"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 6,
+          "ColorName": "Orange",
+          "Description": "EndTask",
+          "Command": "Extension_CMD_TaskEnd"
+        }
+      ]
+    },
+    {
+      "No": 2,
+      "Description": "IO",
+      "PalItems": [
+        {
+          "LocateRow": 0,
+          "LocateCol": 0,
+          "ColorName": "AliceBlue",
+          "Description": "Input 0",
+          "Command": "Print Sw(0)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 1,
+          "ColorName": "AliceBlue",
+          "Description": "Input 1",
+          "Command": "Print Sw(1)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 2,
+          "ColorName": "AliceBlue",
+          "Description": "Input 2",
+          "Command": "Print Sw(2)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 3,
+          "ColorName": "AliceBlue",
+          "Description": "Input 3",
+          "Command": "Print Sw(3)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 4,
+          "ColorName": "AliceBlue",
+          "Description": "Input 4",
+          "Command": "Print Sw(4)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 5,
+          "ColorName": "AliceBlue",
+          "Description": "Input 5",
+          "Command": "Print Sw(5)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 6,
+          "ColorName": "AliceBlue",
+          "Description": "Input 6",
+          "Command": "Print Sw(6)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 7,
+          "ColorName": "AliceBlue",
+          "Description": "Input 7",
+          "Command": "Print Sw(7)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 0,
+          "ColorName": "AntiqueWhite",
+          "Description": "Output 0",
+          "Command": "Print Oport(0)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 1,
+          "ColorName": "AntiqueWhite",
+          "Description": "Output 1",
+          "Command": "Print Oport(1)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 2,
+          "ColorName": "AntiqueWhite",
+          "Description": "Output 2",
+          "Command": "Print Oport(2)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 3,
+          "ColorName": "AntiqueWhite",
+          "Description": "Output 3",
+          "Command": "Print Oport(3)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 4,
+          "ColorName": "AntiqueWhite",
+          "Description": "Output 4",
+          "Command": "Print Oport(4)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 5,
+          "ColorName": "AntiqueWhite",
+          "Description": "Output 5",
+          "Command": "Print Oport(5)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 6,
+          "ColorName": "AntiqueWhite",
+          "Description": "Output 6",
+          "Command": "Print Oport(6)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 7,
+          "ColorName": "AntiqueWhite",
+          "Description": "Output 7",
+          "Command": "Print Oport(7)"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 0,
+          "ColorName": "AntiqueWhite",
+          "Description": "",
+          "Command": "On 0"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 1,
+          "ColorName": "AntiqueWhite",
+          "Description": "",
+          "Command": "On 1"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 2,
+          "ColorName": "AntiqueWhite",
+          "Description": "",
+          "Command": "On 2"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 3,
+          "ColorName": "AntiqueWhite",
+          "Description": "",
+          "Command": "On 3"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 4,
+          "ColorName": "AntiqueWhite",
+          "Description": "",
+          "Command": "On 4"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 5,
+          "ColorName": "AntiqueWhite",
+          "Description": "",
+          "Command": "On 5"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 6,
+          "ColorName": "AntiqueWhite",
+          "Description": "",
+          "Command": "On 6"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 7,
+          "ColorName": "AntiqueWhite",
+          "Description": "",
+          "Command": "On 7"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 0,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Off 0"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 1,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Off 1"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 2,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Off 2"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 3,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Off 3"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 4,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Off 4"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 5,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Off 5"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 6,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Off 6"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 7,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Off 7"
+        }
+      ]
+    },
+    {
+      "No": 3,
+      "Description": "Jog",
+      "PalItems": [
+        {
+          "LocateRow": 2,
+          "LocateCol": 2,
+          "ColorName": "AliceBlue",
+          "Description": "",
+          "Command": "Extension_CMD_SetJogSpeedLow"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 3,
+          "ColorName": "AliceBlue",
+          "Description": "",
+          "Command": "Extension_CMD_SetJogSpeedHigh"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 3,
+          "ColorName": "BlueViolet",
+          "Description": "",
+          "Command": "Extension_CMD_JogWorldYMinus"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 2,
+          "ColorName": "BlueViolet",
+          "Description": "",
+          "Command": "Extension_CMD_JogWorldXPlus"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 4,
+          "ColorName": "BlueViolet",
+          "Description": "",
+          "Command": "Extension_CMD_JogWorldXMinus"
+        },
+        {
+          "LocateRow": 6,
+          "LocateCol": 3,
+          "ColorName": "BlueViolet",
+          "Description": "",
+          "Command": "Extension_CMD_JogWorldYPlus"
+        }
+      ]
+    },
+    {
+      "No": 4,
+      "Description": "SCARA",
+      "PalItems": [
+        {
+          "LocateRow": 0,
+          "LocateCol": 0,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(0,0,0,0)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 1,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(90,-30,0,0)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 3,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(90,30,0,0)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 4,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(180,0,0,0)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 6,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Print Here"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 7,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Print Agl(1), Agl(2), Agl(3), Agl(4)"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 0,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(45,0,0,0)"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 1,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(60,0,0,0)"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 2,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(90,0,0,0)"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 3,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(120,0,0,0)"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 4,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(135,0,0,0)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 0,
+          "ColorName": "Orange",
+          "Description": "",
+          "Command": "Motor Off"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 1,
+          "ColorName": "Orange",
+          "Description": "",
+          "Command": "Motor On"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 2,
+          "ColorName": "Orange",
+          "Description": "",
+          "Command": "Reset"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 2,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here -Y(30)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here \u002BX(30)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 3,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here -X(30)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 5,
+          "ColorName": "RoyalBlue",
+          "Description": "",
+          "Command": "Go Here \u002BZ(30)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 7,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go Here -TLU(30)"
+        },
+        {
+          "LocateRow": 6,
+          "LocateCol": 2,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here \u002BY(30)"
+        },
+        {
+          "LocateRow": 6,
+          "LocateCol": 5,
+          "ColorName": "RoyalBlue",
+          "Description": "",
+          "Command": "Go Here -Z(30)"
+        },
+        {
+          "LocateRow": 6,
+          "LocateCol": 7,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go Here \u002BTLU(30)"
+        }
+      ]
+    },
+    {
+      "No": 5,
+      "Description": "SixAxes",
+      "PalItems": [
+        {
+          "LocateRow": 0,
+          "LocateCol": 0,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(0,0,0,0,0,0)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 1,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go JA(0,0,0,0,-90,0)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 2,
+          "ColorName": "Chartreuse",
+          "Description": "PoseUp",
+          "Command": "Go JA(0,0,0,0,0,0)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 3,
+          "ColorName": "Chartreuse",
+          "Description": "PoseDown",
+          "Command": "Go JA(0,0,0,0,-90,0)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 6,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Print Here"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 7,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Print Agl(1), Agl(2), Agl(3), Agl(4), Agl(5), Agl(6)"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 0,
+          "ColorName": "Orange",
+          "Description": "",
+          "Command": "Motor Off"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 1,
+          "ColorName": "Orange",
+          "Description": "",
+          "Command": "Motor On"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 2,
+          "ColorName": "Orange",
+          "Description": "",
+          "Command": "Reset"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 5,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go Here -TLU(10)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 6,
+          "ColorName": "BurlyWood",
+          "Description": "",
+          "Command": "Go Here \u002BTLX(30)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 7,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go Here \u002BTLU(10)"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 0,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here -X(20) -Y(20)"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here -Y(30)"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 2,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here \u002BX(20) -Y(20)"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 5,
+          "ColorName": "BurlyWood",
+          "Description": "",
+          "Command": "Go Here -TLY(30)"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 6,
+          "ColorName": "DarkKhaki",
+          "Description": "",
+          "Command": "Go Here \u002BTLZ(30)"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 7,
+          "ColorName": "BurlyWood",
+          "Description": "",
+          "Command": "Go Here \u002BTLY(30)"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 0,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here -X(30)"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 1,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go Align(Here,6)"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 2,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here \u002BX(30)"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 3,
+          "ColorName": "RoyalBlue",
+          "Description": "",
+          "Command": "Go Here \u002BZ(30)"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 5,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go Here \u002BTLW(10)"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 6,
+          "ColorName": "DarkKhaki",
+          "Description": "",
+          "Command": "Go Here -TLZ(30)"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 7,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go Here -TLW(10)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 0,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here -X(20) \u002BY(20)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here \u002BY(30)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 2,
+          "ColorName": "CornflowerBlue",
+          "Description": "",
+          "Command": "Go Here \u002BX(20) \u002BY(20)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 3,
+          "ColorName": "RoyalBlue",
+          "Description": "",
+          "Command": "Go Here -Z(30)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 6,
+          "ColorName": "BurlyWood",
+          "Description": "",
+          "Command": "Go Here -TLX(30)"
+        },
+        {
+          "LocateRow": 6,
+          "LocateCol": 0,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Print P1"
+        },
+        {
+          "LocateRow": 6,
+          "LocateCol": 1,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Print P2"
+        },
+        {
+          "LocateRow": 6,
+          "LocateCol": 6,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go Here \u002BTLV(10)"
+        },
+        {
+          "LocateRow": 7,
+          "LocateCol": 0,
+          "ColorName": "LightBlue",
+          "Description": "TchP1",
+          "Command": "P1=Here;SavePoints \u0022robot1.pts\u0022"
+        },
+        {
+          "LocateRow": 7,
+          "LocateCol": 1,
+          "ColorName": "LightBlue",
+          "Description": "TchP2",
+          "Command": "P2=Here;SavePoints \u0022robot1.pts\u0022"
+        },
+        {
+          "LocateRow": 7,
+          "LocateCol": 2,
+          "ColorName": "LightBlue",
+          "Description": "Go P1 P2",
+          "Command": "Go P1;Go P2"
+        },
+        {
+          "LocateRow": 7,
+          "LocateCol": 6,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "Go Here -TLV(10)"
+        }
+      ]
+    },
+    {
+      "No": 6,
+      "Description": "Maintenance",
+      "PalItems": [
+        {
+          "LocateRow": 0,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "ControllerStatus",
+          "Command": "Print CtrlInfo(1)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 4,
+          "ColorName": "LightYellow",
+          "Description": "",
+          "Command": "HealthCtrlInfo(1)"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 5,
+          "ColorName": "LightYellow",
+          "Description": "",
+          "Command": "HealthRBInfo 1, 0"
+        },
+        {
+          "LocateRow": 0,
+          "LocateCol": 7,
+          "ColorName": "Gold",
+          "Description": "",
+          "Command": "Date"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "EnableSwitch",
+          "Command": "Print CtrlInfo(2)"
+        },
+        {
+          "LocateRow": 1,
+          "LocateCol": 7,
+          "ColorName": "Gold",
+          "Description": "",
+          "Command": "Time"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "CircuitProblem",
+          "Command": "Print CtrlInfo(3)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 3,
+          "ColorName": "LightPink",
+          "Description": "RobotName",
+          "Command": "Print RobotInfo$(0)"
+        },
+        {
+          "LocateRow": 2,
+          "LocateCol": 5,
+          "ColorName": "LightPink",
+          "Description": "",
+          "Command": "Range"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "DryRun",
+          "Command": "Print CtrlInfo(4)"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 3,
+          "ColorName": "LightPink",
+          "Description": "ModelName",
+          "Command": "Print RobotInfo$(1)"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 4,
+          "ColorName": "LightPink",
+          "Description": "",
+          "Command": "Print RobotType"
+        },
+        {
+          "LocateRow": 3,
+          "LocateCol": 7,
+          "ColorName": "Gold",
+          "Description": "",
+          "Command": "Hour"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "ControlDevice",
+          "Command": "Print CtrlInfo(5)"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 3,
+          "ColorName": "LightPink",
+          "Description": "DefaultPtFile",
+          "Command": "Print RobotInfo$(2)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "NumOfRobots",
+          "Command": "Print CtrlInfo(6)"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 3,
+          "ColorName": "LightPink",
+          "Description": "SerialNumber",
+          "Command": "Print RobotInfo$(4)"
+        },
+        {
+          "LocateRow": 6,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "OperationMode",
+          "Command": "Print CtrlInfo(7)"
+        },
+        {
+          "LocateRow": 7,
+          "LocateCol": 1,
+          "ColorName": "CornflowerBlue",
+          "Description": "FirmwareVersion",
+          "Command": "Print CtrlInfo(9)"
+        },
+        {
+          "LocateRow": 7,
+          "LocateCol": 7,
+          "ColorName": "White",
+          "Description": "",
+          "Command": "SysConfig"
+        }
+      ]
+    },
+    {
+      "No": 7,
+      "Description": "Settings",
+      "PalItems": [
+        {
+          "LocateRow": 3,
+          "LocateCol": 5,
+          "ColorName": "Lavender",
+          "Description": "EditFiles",
+          "Command": "CommandPalette_CMD_ShowEditFilesWindow"
+        },
+        {
+          "LocateRow": 4,
+          "LocateCol": 3,
+          "ColorName": "DeepSkyBlue",
+          "Description": "Instruction",
+          "Command": "CommandPalette_CMD_ShowInstructionWindow"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 3,
+          "ColorName": "Lavender",
+          "Description": "InstructionEdit",
+          "Command": "CommandPalette_CMD_ShowInstructionEditWindow"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 5,
+          "ColorName": "Lavender",
+          "Description": "CmdSetEdit",
+          "Command": "CommandPalette_CMD_ShowCommandSetEditWindow"
+        },
+        {
+          "LocateRow": 5,
+          "LocateCol": 6,
+          "ColorName": "Lavender",
+          "Description": "Settings",
+          "Command": "CommandPalette_CMD_ShowSettingsWindow"
+        }
+      ]
+    }
+  ],
+  "InstructionFont": "Arial",
+  "Instructions": [
+    {
+      "Name": "Instruction Example",
+      "InstructionText": "# Instruction Example\r\n\r\n## Controller Reset\r\nPerform the following steps.\r\n- Controller Connection\r\n- Controller Reset\r\n\r\n### Controller Connection\r\nFirst, connect to the controller.\r\n\r\n$Pause\r\n\r\n### Controller Reset\r\nOnce you have connected to the controller, click the following button.\r\n\r\n$Palette 0 0 0"
+    }
+  ]
+}

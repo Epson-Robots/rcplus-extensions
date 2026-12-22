@@ -130,6 +130,8 @@ Apache License 2.0
     
   <Intel Threading Building Blocks v2021.11>
     
+  <KhronosGroup/OpenGL-Registry 20170911-93e0595>
+    Copyright (c) 2013-2017 The Khronos Group Inc.
   <material-design-icons 4.0.0>
     
   <Microsoft.AspNetCore.Hosting.Abstractions 2.3.0>
@@ -470,7 +472,7 @@ BSD 2-Clause "Simplified" License
   <torch 2.12.0+cu130>
     
   <uri-js 4.4.1>
-    Copyright 2011 Gary Court. All rights reserved.
+    
   <xxHash GenICam-Runtime-3.4.1.1>
     
   <zstd 1.5.7.0>
@@ -1471,7 +1473,7 @@ GNU General Public License v2.0 only
     
   <git 2.52.0>
     
-  <Git for Windows 2.52.0.windows.1>
+  <Git for Windows 2.56.1.windows.1>
     
   <Libgcrypt 1.11.2>
     Copyright (C) 1989,1991-2018 Free Software Foundation, Inc.
@@ -3005,6 +3007,39 @@ MIT License
     Copyright (c) 2014-present Sebastian McKenzie and other contributors
   <@emotion/hash 0.8.0>
     Copyright (c) Emotion team and other contributors
+  <@intlify/core-base 11.4.16>
+    The MIT License (MIT)
+    Copyright (c) 2020 kazuya kawaguchi
+    Permission is hereby granted, free of charge, to any person obtaining a copy of
+    this software and associated documentation files (the "Software"), to deal in
+    the Software without restriction, including without limitation the rights to
+    use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+    the Software, and to permit persons to whom the Software is furnished to do so,
+    subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+  <@intlify/message-compiler 11.4.16>
+    The MIT License (MIT)
+    Copyright (c) 2020 kazuya kawaguchi
+    Permission is hereby granted, free of charge, to any person obtaining a copy of
+    this software and associated documentation files (the "Software"), to deal in
+    the Software without restriction, including without limitation the rights to
+    use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+    the Software, and to permit persons to whom the Software is furnished to do so,
+    subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+  <@intlify/shared 11.4.16>
+    The MIT License (MIT)
+    Copyright (c) 2020 kazuya kawaguchi
+    Permission is hereby granted, free of charge, to any person obtaining a copy of
+    this software and associated documentation files (the "Software"), to deal in
+    the Software without restriction, including without limitation the rights to
+    use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+    the Software, and to permit persons to whom the Software is furnished to do so,
+    subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
   <@material-ui/icons 4.11.3>
     Copyright (c) 2014 Call-Em-All
   <@mui/lab 4.0.0-alpha.61>
@@ -3017,6 +3052,50 @@ MIT License
     Copyright (c) 2014 Call-Em-All
   <@mui/utils 4.11.3>
     Copyright (c) 2014 Call-Em-All
+  <@vue/reactivity 3.5.44>
+    The MIT License (MIT)
+    Copyright (c) 2018-present, Yuxi (Evan) You
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+  <@vue/runtime-core 3.5.44>
+    The MIT License (MIT)
+    Copyright (c) 2018-present, Yuxi (Evan) You
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+  <@vue/runtime-dom 3.5.44>
+    The MIT License (MIT)
+    Copyright (c) 2018-present, Yuxi (Evan) You
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+  <@vue/shared 3.5.44>
+    The MIT License (MIT)
+    Copyright (c) 2018-present, Yuxi (Evan) You
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
   <ajv 6.12.6>
     Copyright (c) 2015-2017 Evgeny Poberezkin
   <altgraph 0.17.5>
@@ -3527,6 +3606,28 @@ MIT License
     Copyright (c) 2015 Athan Reines.
   <validate.io-number 1.0.3>
     Copyright (c) 2014 Athan Reines.
+  <vue-i18n 11.4.16>
+    The MIT License (MIT)
+    Copyright (c) 2020 kazuya kawaguchi
+    Permission is hereby granted, free of charge, to any person obtaining a copy of
+    this software and associated documentation files (the "Software"), to deal in
+    the Software without restriction, including without limitation the rights to
+    use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+    the Software, and to permit persons to whom the Software is furnished to do so,
+    subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+  <vue-router 5.4.0>
+    The MIT License (MIT)
+    Copyright (c) 2019-present Eduardo San Martin Morote
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
   <WpfDesigner 8.1.19>
     Copyright (c) 2015 ICSharpCode
   <XSLTProc GenICam-Runtime-3.4.1.1>
@@ -4426,4 +4527,4 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 ======================================================================
 
-2026-09-14T18:52:59+09:00 0002 01 881F43FE
+2026-12-10T14:13:46+09:00 0002 00 0C90D550

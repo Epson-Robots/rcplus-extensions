@@ -1,0 +1,30 @@
+﻿<Window x:Class="CommandPalette.ViewWindows.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CommandPalette.ViewWindows"
+        xmlns:vc="clr-namespace:CommandPalette.ViewControls"
+        xmlns:rt="clr-namespace:CommandPalette"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="ToolWindow"
+        ResizeMode="NoResize"
+        Title="{Binding Path=[Settings_Title].Value, Source={x:Static rt:Main.Captions}}" SizeToContent="Height" Width="820">
+    <DockPanel Margin="8">
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0 0 0 0">
+            <StackPanel.Resources>
+                <Style TargetType="Button">
+                    <Setter Property="Margin" Value="4 0 0 0"/>
+                    <Setter Property="MinWidth" Value="30"/>
+                </Style>
+            </StackPanel.Resources>
+            <Button x:Name="_btnApply" Content="{Binding Path=[Common_Apply].Value, Source={x:Static rt:Main.Captions}}"/>
+            <Button x:Name="_btnOK" Content="{Binding Path=[Common_OK].Value, Source={x:Static rt:Main.Captions}}"/>
+            <Button x:Name="_btnCancel" Content="{Binding Path=[Common_Cancel].Value, Source={x:Static rt:Main.Captions}}"/>
+        </StackPanel>
+        <Grid>
+            <vc:SettingsPaneControl x:Name="_settingsPane"/>
+        </Grid>
+    </DockPanel>
+</Window>
