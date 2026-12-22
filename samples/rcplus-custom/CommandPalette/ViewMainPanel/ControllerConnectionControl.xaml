@@ -1,0 +1,31 @@
+﻿<UserControl x:Class="CommandPalette.ViewControls.ControllerConnectionControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:CommandPalette.ViewControls"
+             mc:Ignorable="d" 
+             d:DesignHeight="40" d:DesignWidth="600">
+    <Grid Height="36">
+        <Grid.Resources>
+            <Style TargetType="local:ControllerStatusLabelControl">
+                <Setter Property="Margin" Value="4 7"/>
+                <Setter Property="Width" Value="64"/>
+            </Style>
+        </Grid.Resources>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <local:TouchButton x:Name="_btnConnect" Margin="0 0 10 0" MinWidth="76"/>
+        <local:ControllerStatusLabelControl Grid.Column="1" x:Name="_labelEStop" StatusName="EStop"/>
+        <local:ControllerStatusLabelControl Grid.Column="2" x:Name="_labelSafeguard" StatusName="Safeguard"/>
+        <local:ControllerStatusLabelControl Grid.Column="3" x:Name="_labelError" StatusName="Error"/>
+        <local:ControllerStatusLabelControl Grid.Column="4" x:Name="_labelWarning" StatusName="Warning"/>
+        <TextBlock Grid.Column="5" x:Name="_txtBlockMessage" TextWrapping="Wrap" FontSize="10" Margin="8 0 8 0" Padding="4 2" Background="#40FFFFFF" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+    </Grid>
+</UserControl>

@@ -1,0 +1,103 @@
+category: RC+ Extensions.V2
+id: CommandPalette_7efb5a2d-aa01-4848-b7d0-91ccdb314f59
+rcplus_version: 8.2.1.0
+vendor: com.example
+vendor_info:
+  en: Seiko Epson Corporation
+  ja: Seiko Epson Corporation
+  de: Seiko Epson Corporation
+  fr: Seiko Epson Corporation
+  es: Seiko Epson Corporation
+  zh-Hans: Seiko Epson Corporation
+  zh-Hant: Seiko Epson Corporation
+  default: en
+version: 1.0.0
+released_at: "2026-12-22T00:00:00Z"
+name:
+  en: Command Palettte
+  ja: コマンドパレット
+  de: Befehlspalette
+  fr: Palette de commandes
+  es: Paleta de comandos
+  zh-Hans: 命令面板
+  zh-Hant: 命令面板
+  default: en
+summary:
+  en: This provides a dedicated screen where you can freely assign SPEL commands to buttons arranged in a grid and execute them.
+  ja: SPELコマンドを格子状に配置されたボタンへ自由に割り当て、実行できる専用画面を提供します。
+  de: Hierfür steht ein spezieller Bildschirm zur Verfügung, auf dem Sie SPEL-Befehle frei Schaltflächen in einem Raster zuweisen und diese ausführen können.
+  fr: Ceci fournit un écran dédié où vous pouvez librement assigner des commandes SPEL à des boutons disposés en grille et les exécuter.
+  es: Esto proporciona una pantalla dedicada donde puede asignar libremente comandos SPEL a botones dispuestos en una cuadrícula y ejecutarlos.
+  zh-Hans: 这提供了一个专用屏幕，您可以在其中自由地将 SPEL 命令分配给网格中排列的按钮并执行它们。
+  zh-Hant: 這提供了一個專用螢幕，您可以在其中自由地將 SPEL 命令分配給網格中排列的按鈕並執行它們。
+  default: en
+description:
+  en: |
+    Using the command palette allows you to do the following:
+    
+    - You can assign and execute necessary SPEL commands to buttons on the palette in any order you like.
+    - You can record and view the history of commands executed using the command palette.
+    
+    For installation instructions and detailed usage, please refer to the README available on GitHub.
+    
+    <https://github.com/Epson-Robots/rcplus-extensions/tree/8.2.1.0/samples/rcplus-custom/CommandPalette>
+  ja: |
+    コマンドパレットを使用すると以下のことができるようになります。
+    
+    - 必要なSPELコマンドをパレット上のボタンに任意の配置で設定し実行できます。
+    - コマンドパレットで実行したコマンドを履歴として記録、表示確認できます。
+    
+    インストール方法や詳細な使用方法については、GitHub 上で公開している README を参照してください。
+    
+    <https://github.com/Epson-Robots/rcplus-extensions/tree/8.2.1.0/samples/rcplus-custom/CommandPalette>
+  de: |
+    Die Befehlspalette bietet Ihnen folgende Möglichkeiten:
+    
+    - Sie können den Schaltflächen der Palette die benötigten SPEL-Befehle in beliebiger Reihenfolge zuweisen und ausführen.
+    - Sie können den Verlauf der mit der Befehlspalette ausgeführten Befehle aufzeichnen und anzeigen.
+    
+    Installationsanweisungen und detaillierte Informationen zur Verwendung finden Sie in der README-Datei auf GitHub.
+    
+    <https://github.com/Epson-Robots/rcplus-extensions/tree/8.2.1.0/samples/rcplus-custom/CommandPalette>
+  fr: |
+    L'utilisation de la palette de commandes vous permet d'effectuer les opérations suivantes :
+    
+    - Vous pouvez assigner et exécuter les commandes SPEL nécessaires aux boutons de la palette, dans l'ordre de votre choix.
+    - Vous pouvez enregistrer et consulter l'historique des commandes exécutées à l'aide de la palette de commandes.
+    
+    Pour les instructions d'installation et l'utilisation détaillée, consultez le fichier README disponible sur GitHub.
+    
+    <https://github.com/Epson-Robots/rcplus-extensions/tree/8.2.1.0/samples/rcplus-custom/CommandPalette>
+  es: |
+    El uso de la paleta de comandos le permite realizar lo siguiente:
+    
+    - Puede asignar y ejecutar los comandos SPEL necesarios a los botones de la paleta en el orden que prefiera.
+    - Puede registrar y consultar el historial de comandos ejecutados mediante la paleta de comandos.
+    
+    Para instr. de inst. e inf. detallada sobre su uso, consulte el archivo README disponible en GitHub.
+    
+    <https://github.com/Epson-Robots/rcplus-extensions/tree/8.2.1.0/samples/rcplus-custom/CommandPalette>
+  zh-Hans: |
+    使用命令面板可以执行以下操作：
+    
+    - 您可以将所需的 SPEL 命令分配到面板上的按钮，并按任意顺序执行这些命令。
+    - 您可以记录和查看使用命令面板执行的命令历史记录。
+    
+    关于安装方法及详细的使用方法，请参阅GitHub上公开的README。
+    
+    <https://github.com/Epson-Robots/rcplus-extensions/tree/8.2.1.0/samples/rcplus-custom/CommandPalette>
+  zh-Hant: |
+    使用命令面板可以執行以下操作：
+    
+    - 您可以將所需的 SPEL 指令指派到面板上的按鈕，並以任何順序執行這些指令。
+    - 您可以記錄和查看使用命令面板執行的命令歷史記錄。
+    
+    有關安裝方式與詳細使用方法，請參閱GitHub上公開的README。
+    
+    <https://github.com/Epson-Robots/rcplus-extensions/tree/8.2.1.0/samples/rcplus-custom/CommandPalette>
+  default: en
+image_file:
+  en: image.png
+  default: en
+apply_distribution_license: false
+force_enable_without_license: false

@@ -1,7 +1,7 @@
 # Epson RC+ 8.0<br/>RC+ Extensions
 
-Rev.3  
-JAM269S9173F  
+Rev.4  
+JAM26ZS9541F  
 
 [日本語](./readme_ja.md) / [English](./readme.md)
 
@@ -35,7 +35,8 @@ Extensionを開発するうえで、具体的な実装方法を確認する際�
 | IntegratedJogPanel | ポイント位置を2Dビューで確認しながら、連続したポイント一覧の作成・編集を一画面で効率よく行うことが可能です。 |
 | SMCElectricGripper | SMC電動グリッパ LEHRシリーズの設定および制御を可能とします。 |
 | SpelAnalysisTool | 簡単にSPEL+プログラムの分析を行えるようにするために、ログ出力ライブラリと出力されたログを表やグラフなどで表示する画面を提供します。 |
-| VanguardModelPFScrewdriver | 株式会社バンガードシステムズ製の電動トルクドライバーに対応した拡張機能です。 |
+| VanguardModelPFScrewdriver | 株式会社バンガードシステムズ製の電動トルクドライバーに対応する拡張機能です。 |
+| CommandPallet | SPELコマンドを格子状に配置したボタンに自由に割り当てて実行できる専用画面を提供します。 |
 
 
 **PCビジョン カスタムビジョンオブジェクト**

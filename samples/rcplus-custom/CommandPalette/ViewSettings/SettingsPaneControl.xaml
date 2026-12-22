@@ -1,0 +1,150 @@
+﻿<UserControl x:Class="CommandPalette.ViewControls.SettingsPaneControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:CommandPalette.ViewControls"
+             xmlns:rt="clr-namespace:CommandPalette"
+             mc:Ignorable="d" 
+             d:DesignWidth="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="8"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.Resources>
+            <Style TargetType="GroupBox">
+                <Setter Property="Padding" Value="16 8 16 8"/>
+                <Setter Property="Margin" Value="0 0 0 8"/>
+            </Style>
+            <Style TargetType="TextBlock">
+                <Setter Property="VerticalAlignment" Value="Center"/>
+            </Style>
+            <Style TargetType="TextBox" x:Key="fontTxtBoxStyle">
+                <Setter Property="Margin" Value="8 0 16 0"/>
+                <Setter Property="MinWidth" Value="80"/>
+            </Style>
+            <Style TargetType="local:IntTextBox">
+                <Setter Property="Margin" Value="16 0 16 0"/>
+                <Setter Property="MinWidth" Value="64"/>
+            </Style>
+            <Style TargetType="ComboBox">
+                <Setter Property="Margin" Value="8 0 16 0"/>
+                <Setter Property="MinWidth" Value="60"/>
+                <Setter Property="VerticalAlignment" Value="Center"/>
+            </Style>
+            <Style TargetType="RadioButton">
+                <Setter Property="Margin" Value="0 0 24 0"/>
+                <Setter Property="VerticalAlignment" Value="Center"/>
+            </Style>
+        </Grid.Resources>
+        <StackPanel Grid.Column="0">
+            <GroupBox Header="{Binding Path=[Settings_Launch].Value, Source={x:Static rt:Main.Captions}}">
+                <StackPanel>
+                    <CheckBox Content="{Binding Path=[Settings_LaunchDialog].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding InitialLaunchMethodIsDialog}"/>
+                    <CheckBox Content="{Binding Path=[Settings_LaunchConnectController].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding ConnectControllerAtLaunch}" Margin="0 8 0 0"/>
+                    <CheckBox Content="{Binding Path=[Settings_LaunchRecStartCommandHistory].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding CommandHistoryRecStartAtLaunch}" Margin="0 8 0 0"/>
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="{Binding Path=[Settings_DockingSettings].Value, Source={x:Static rt:Main.Captions}}">
+                <StackPanel>
+                    <CheckBox Content="{Binding Path=[Settings_DockingWidthLimit].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding DockingMaximumWidthLimit}"/>
+                    <StackPanel Orientation="Horizontal" Margin="0 8 0 0">
+                        <TextBlock Text="{Binding Path=[Settings_DockingMaximumWidth].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <local:IntTextBox Val="{Binding DockingMaximumWidth}" MaxVal="9999"/>
+                    </StackPanel>
+                    <CheckBox Content="{Binding Path=[Settings_DockingShowInstruction].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding DockingShowInstruction}" Margin="0 8 0 0"/>
+                    <CheckBox Content="{Binding Path=[Settings_DockingShowCommandHistory].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding DockingShowCommandHistory}" Margin="0 8 0 0"/>
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="{Binding Path=[Settings_DialogSettings].Value, Source={x:Static rt:Main.Captions}}">
+                <StackPanel>
+                    <StackPanel>
+                        <CheckBox Content="{Binding Path=[Settings_DialogMaximized].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding DialogMaximized}"/>
+                        <CheckBox Content="{Binding Path=[Settings_DialogSizeVariable].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding DialogSizeVariable}" Margin="0 8 0 0"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0 8 0 0">
+                        <TextBlock Text="{Binding Path=[Common_Width].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <local:IntTextBox Val="{Binding DialogSizeWidth}" MaxVal="9999"/>
+                        <TextBlock Text="{Binding Path=[Common_Height].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <local:IntTextBox Val="{Binding DialogSizeHeight}" MaxVal="9999"/>
+                    </StackPanel>
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="{Binding Path=[Settings_Editing].Value, Source={x:Static rt:Main.Captions}}">
+                <StackPanel Orientation="Horizontal">
+                    <CheckBox Content="{Binding Path=[Settings_EditingSuppress].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding SuppressEditing}"/>
+                </StackPanel>
+            </GroupBox>
+        </StackPanel>
+        <StackPanel Grid.Column="2">
+            <GroupBox Header="{Binding Path=[Settings_MainPanel].Value, Source={x:Static rt:Main.Captions}}">
+                <StackPanel>
+                    <UniformGrid Columns="2">
+                        <TextBlock Text="{Binding Path=[Common_BackgroundColor].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <local:ColorSelectControl ColorName="{Binding MainPanelBgColor}"/>
+                    </UniformGrid>
+                    <CheckBox Content="{Binding Path=[Settings_MainPanelClickSound].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding MainPanelBtnClickSound}" Margin="0 8 0 0"/>
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="{Binding Path=[Settings_DisplayArea].Value, Source={x:Static rt:Main.Captions}}">
+                <StackPanel>
+                    <UniformGrid Columns="2">
+                        <TextBlock Text="{Binding Path=[Common_BackgroundColor].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <local:ColorSelectControl ColorName="{Binding DisplayAreaBgColor}"/>
+                        <TextBlock Text="{Binding Path=[Common_ForegroundColor].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <local:ColorSelectControl ColorName="{Binding DisplayAreaFgColor}"/>
+                    </UniformGrid>
+                    <StackPanel Orientation="Horizontal" Margin="0 8 0 0">
+                        <TextBlock Text="{Binding Path=[Common_Font].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <TextBox x:Name="_txtBoxDisplayAreaFont" Style="{StaticResource fontTxtBoxStyle}" Text="{Binding DisplayAreaFont}" Margin="8 0 0 0"/>
+                        <Button x:Name="_btnDisplayAreaFont" Content=" ... " Margin="0 0 16 0"/>
+                        <TextBlock Text="{Binding Path=[Common_FontSize].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <local:IntTextBox Val="{Binding DisplayAreaFontSize}" MaxVal="99"/>
+                    </StackPanel>
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="{Binding Path=[Settings_CommandButton].Value, Source={x:Static rt:Main.Captions}}">
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding Path=[Common_Font].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <TextBox x:Name="_txtBoxCommandBtnFont" Style="{StaticResource fontTxtBoxStyle}" Text="{Binding CommandBtnFont}" Margin="8 0 0 0"/>
+                        <Button x:Name="_btnCommandBtnFont" Content=" ... " Margin="0 0 16 0"/>
+                        <TextBlock Text="{Binding Path=[Common_FontSize].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <local:IntTextBox Val="{Binding CommandBtnFontSize}" MaxVal="99"/>
+                    </StackPanel>
+                    
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="{Binding Path=[Settings_Speech].Value, Source={x:Static rt:Main.Captions}}">
+                <StackPanel>
+                    <StackPanel.Resources>
+                        <Style TargetType="TextBox">
+                            <Setter Property="Margin" Value="0 2"/>
+                        </Style>
+                        <Style TargetType="Button">
+                            <Setter Property="Margin" Value="0 2"/>
+                            <Setter Property="HorizontalAlignment" Value="Left"/>
+                        </Style>
+                    </StackPanel.Resources>
+                    <CheckBox Content="{Binding Path=[Common_Enabled].Value, Source={x:Static rt:Main.Captions}}" IsChecked="{Binding IsSpeechEnabled}"/>
+                    <UniformGrid Columns="3" Margin="0 8 0 0">
+                        <TextBlock Text="{Binding Path=[Settings_SpeechVoiceCulture].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <TextBox x:Name="_txtBoxVoiceCulture" Text="{Binding SpeechVoiceCulture}"/>
+                        <Button x:Name="_btnVoiceCulture" Content=" ... "/>
+                        <TextBlock Text="{Binding Path=[Settings_SpeechVoiceName].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <TextBox x:Name="_txtBoxVoiceName" Text="{Binding SpeechVoiceName}"/>
+                        <Button x:Name="_btnVoiceName" Content=" ... "/>
+                        <TextBlock Text="{Binding Path=[Settings_SpeechRunWord].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <TextBox Text="{Binding SpeechRunWord}" MaxLength="64"/>
+                        <Button x:Name="_btnTestSpeechRunWord" Content="{Binding Path=[Common_Test].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <TextBlock Text="{Binding Path=[Settings_SpeechErrorOccurredWord].Value, Source={x:Static rt:Main.Captions}}"/>
+                        <TextBox Text="{Binding SpeechErrorOccurredWord}" MaxLength="64"/>
+                        <Button x:Name="_btnTestSpeechErrorOccurredWord" Content="{Binding Path=[Common_Test].Value, Source={x:Static rt:Main.Captions}}"/>
+                    </UniformGrid>
+                </StackPanel>
+            </GroupBox>
+        </StackPanel>
+    </Grid>
+</UserControl>
